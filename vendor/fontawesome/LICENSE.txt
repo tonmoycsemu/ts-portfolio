@@ -1,0 +1,12 @@
+Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com
+License - https://fontawesome.com/license/free
+
+Icons: CC BY 4.0 License (https://creativecommons.org/licenses/by/4.0/)
+Fonts: SIL OFL 1.1 License (https://scripts.sil.org/OFL)
+Code:  MIT License (https://opensource.org/licenses/MIT)
+
+Copyright 2025 Fonticons, Inc.
+
+This is the free edition. It may be used in personal and commercial
+projects as long as this notice and the header comment in
+css/all.min.css stay in place.
